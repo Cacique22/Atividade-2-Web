@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+
+}
+
+header{
+    background-image: linear-gradient(to right, #024F28, #00CC5B);
+    padding: 30px;
+    padding-bottom: 15px;
+    color: aliceblue;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    padding: 15px;
+}
+
+header > h1{
+    text-align: center;
+}
+
+nav{
+    padding-top: 10px;
+
+    text-align: center;
+}
+
+nav > a > p{
+    display: inline-block;
+    align-items: center;
+    color: aliceblue;
+    padding-left: 5px;
+    padding-right: 5px;
+    text-align: center;
+    font-weight: 700;
+}
+nav > a:hover{
+    font-size: 20px;
+}
+
+main{
+   margin: auto;
+   max-width: 900px;
+   min-width: 500;
+}
+
+#quem-somos {
+    padding: 20px;
+    margin-top: 20px auto;
+    display: inline-block;
+    
+}
+
+#quem-somos h1{
+    color: #024F28;
+    text-align: center;
+}
+
+#quem-somos p{
+    padding-top: 10px;
+    width: 500px;
+}
+
+figure > img{
+    width: 260px;
+    
+}
+
+figure {
+    display: inline-block;
+    padding: 20px;
+    margin: auto;
+}
+
+#servicos{
+ margin-top: 40px;
+}
+
+#servicos h1{
+    color: #024F28;
+    text-align: center;
+    padding: 20px;
+}
+
+#servicos > .servico{
+    width: 260px;
+    height: 400px;
+    border-style: solid;
+    border-radius: 10px;
+    border-color:#024f29e1;
+    margin: 10px;
+    display: inline-block;
+}
+
+#servicos img{
+    width: 255px;
+    display: inline;
+    border-radius: 10px;
+}
+
+
+.servico h2{
+    margin-left: 10px;
+}
+
+.servico p{
+    margin-left: 10px;
+}
+
+.servico > a{
+    text-decoration: none;
+
+}
+
+.servico > a > p{
+    color: #024F28;
+    border-style: solid;
+    border-radius: 10px;
+    border-color:#024f29e1;
+    width: 90px;
+    height: 30px;
+    text-align: center; 
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-bottom: 5px;
+    padding-top: 10px;
+}
+
+#avaliacoes{
+    margin-top: 30px;
+}
+
+#avaliacoes h2{
+    color: #024F28;
+    text-align: center;
+}
+
+.avaliacao > img{
+    width: 50px;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.avaliacao h3{
+    display: inline;
+    color: #024F28;
+    margin-top: 30px;
+    align-items: start;
+}
+
+.avaliacao p{
+    display: inline;
+    
+}
+
+.avaliacao{
+    background-color: #00cc5c41;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 5px;
+}
+
+#contato {
+    margin: 20px;
+
+}
+
+#contato > h2{
+    color: #024F28;
+    text-align: center;
+}
+
+.nome{
+    display: inline-block;
+}
+
+.email {
+    display: inline-block';
+}
+
+.contato-mapa {
+    display: inline-block;
+
+}
